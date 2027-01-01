@@ -11,8 +11,8 @@
       "@types/react-dom": "^19",
       "tone": "^15",
       "typescript": "^7",
-      "tsdown": "^0.23.10",
-      "vite": "^8.4.4",
+      "tsdown": "^0.23.12",
+      "vite": "^8.4.6",
       "@vitejs/plugin-react": "^6"
     }
   },
@@ -20,7 +20,7 @@
     "@changesets/cli": "^3",
     "@happy-dom/global-registrator": "^21.0.4",
     "@playwright/test": "^1.66",
-    "@types/bun": "^1.4",
+    "@types/bun": "^1.5",
     "typescript": "catalog:"
   }
 }
